@@ -1,0 +1,45 @@
+Perguntas teóricas
+O que é MVC e como ele organiza uma aplicação?
+
+Model view controller, um padrão que divide a aplicação 3 em partes, cada uma deve ter sua responsabilidade clara e bem definida,
+model - lida com dados e comunicação com o banco, view - a parte da interface para o usuario, Controller - a parte que liga a model a view. Um dos pontos fortes é o desacoplamento.
+------------------------------------------
+O que são rotas em Laravel/Silex/Slim?
+
+Rotas ligam uma URL a um código que será executado. Cada framework terá sua definição para tratar das rotas e sua robustes para lidar com cada uma, no laravel temos as rotas web que podem ser estruturadas de uma forma simples e pratica ligando ao controler e chamando o metodo a ser usado no controller, as rotas api do laravel ja são protegidas por CSRF token,
+-----------------------------------------
+O que é uma migration e para que serve?
+
+A migration serve para voce criar e estruturar as tabelas do banco de dados de forma direta, voce tem comandos artisan para as migrations como :
+php artisan migrate:fresh, migrate:install, migrate:refresh, migrate:reset. As migrations também versionam e padronizam o banco.
+ ----------------------------------------------------
+Explique a diferença entre var, let e const.
+
+Var = escopo de função
+let = escopo de bloco
+const = escopo de bloco e valor não pode ser reatribuído
+------------------------------------------------------
+O que é JSON e onde é utilizado?
+
+Uma estrutura de dados, ele é usado de resposta ou envio entre Apis
+---------------------------------------------------------
+Como funciona uma função recursiva no PHP? Escreva um exemplo.
+
+Um função recursiva é uma função que chama ele mesma até compreender determinada condição imposta
+
+function f($n) {
+    if ($n == 0) return 1;
+    return $n * f($n - 1);
+}
+--------------------------------------------------
+O que é uma API? Quais as melhores práticas ?
+
+Uma Api é uma aplicação back end feita para processar, buscar, editar, deletar, ter a logica do negocio com uma boa estrutura, 
+Boas praticas para uma api é uma arquitetura bem definada, exemplo MVC, controller com responsabilidade unica sem validações de request, interface do service que assina o contrato com o service, no service será feita a logica de todo o processamento de informações que enviara para o repository com a responsabilidade através de um ORM fazer as inserções e entre outros no banco de dados. Para uma boa api usar praticar de clean code, reutilizar codigos de forma pontual, documentação da api é parte fundamental para uma boa Api, autenticação, tentar padronizar retornos de respostas e usar status HTTP corretamente.
+--------------------------------------------
+Para que serve o composer.json?
+
+O composer.Json fica tudo das dependencias necessarias para utilização do projeto, ele também gerencia autoload, scripts, versões, PSR-4.
+
+
+
